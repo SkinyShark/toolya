@@ -1,0 +1,13 @@
+Modifications to toolya (grom-labs, AGPL-3.0)
+=============================================
+
+This repository is a modified version of toolya (https://toolya.dev,
+upstream: grom-labs/toolya), redistributed under the AGPL-3.0 together with
+its original NOTICE/attribution terms, which are preserved unchanged.
+
+Change (2026-12):
+  - Added an "autoroot" subcommand: one-shot enable of ADB/root over USB with a
+    programmatic re-plug and a root confirmation step.
+
+No other functional changes. The telemetry remains opt-in (prompted, default no)
+and can be skipped with --no-telemetry, exactly as upstream.
